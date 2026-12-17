@@ -1,7 +1,7 @@
 # Module-7
 
-## Name: Joshna.M
-## Reference No: 212225230118
+## Name: swetha sree R
+## Reference No: 212225040452
 
 # EXP NO: 1
 # C PROGRAM FOR ARRAY OF STRUCTURE TO CHECK ELIGIBILITY FOR THE VACCINE
